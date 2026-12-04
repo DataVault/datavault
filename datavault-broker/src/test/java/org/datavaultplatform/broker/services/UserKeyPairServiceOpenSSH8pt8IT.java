@@ -5,7 +5,7 @@ import org.datavaultplatform.common.docker.DockerImage;
 import org.testcontainers.utility.DockerImageName;
 
 /**
- * This test that we CANNOT use an 'ssh-rsa' KeyPair get make an SSH/SFTP connection
+ * This test that we CAN use an 'ssh-rsa' KeyPair get make an SSH/SFTP connection
  * to a server running OpenSSH 8.8
  */
 @Slf4j
@@ -19,7 +19,7 @@ public class UserKeyPairServiceOpenSSH8pt8IT extends BaseUserKeyPairServiceOpenS
 
   @Override
   public boolean isSuccessExpected() {
-    return false;
+    return true;
   }
 
 }
