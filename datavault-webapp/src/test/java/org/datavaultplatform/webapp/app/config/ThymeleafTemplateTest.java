@@ -1726,7 +1726,7 @@ class ThymeleafTemplateTest extends BaseThymeleafTest {
         List<Element> scriptElements = doc.selectXpath("//script", Element.class);
         Element firstScript = scriptElements.get(0);
         assertThat(firstScript.hasAttr("src")).isTrue();
-        assertThat(firstScript.attr("src")).isEqualTo("/dv/resources/jquery/js/jquery-3.7.1.min.js");
+        assertThat(firstScript.attr("src")).isEqualTo("/dv/resources/jquery/js/jquery-3.8.0.min.js");
 
         //check nav value is 'none'
         List<Comment> comments = doc.selectXpath("//div[@id='datavault-header']/comment()", Comment.class);
