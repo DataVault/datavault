@@ -25,6 +25,8 @@ public abstract class DockerImage {
 
   public static final String OPEN_SSH_9pt0_IMAGE_NAME = "linuxserver/openssh-server:version-9.0_p1-r2";
 
+  public static final String OPEN_SSH_10pt3_IMAGE_NAME = "linuxserver/openssh-server:version-10.3_p1-r2";
+
   public static final String OPEN_SSH_IMAGE_NAME = OPEN_SSH_8pt8_IMAGE_NAME;
   public static final DockerImageName OPEN_SSH_IMAGE = parse(OPEN_SSH_IMAGE_NAME);
 }
