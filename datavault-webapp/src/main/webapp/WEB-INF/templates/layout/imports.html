@@ -9,27 +9,27 @@
 
     <!-- jQuery js -->
 
-    <script th:src="@{/resources/jquery/js/jquery-3.7.1.min.js}"></script>
+    <script th:src="@{/resources/jquery/js/jquery-3.8.0.min.js}"></script>
     <!-- <script th:src="@{https://code.jquery.com/jquery-migrate-3.4.1.min.js}"></script> -->
 
     <!-- jQuery UI js -->
 
-    <script th:src="@{/resources/jquery-ui/1.14.1/jquery-ui.min.js}"></script>
-    <link th:href="@{/resources/jquery-ui/1.14.1/themes/smoothness/jquery-ui.min.css}" rel="stylesheet" type="text/css">
+    <script th:src="@{/resources/jquery-ui/1.14.2/jquery-ui.min.js}"></script>
+    <link th:href="@{/resources/jquery-ui/1.14.2/themes/smoothness/jquery-ui.min.css}" rel="stylesheet" type="text/css">
 
     <!-- Bootstrap 5 -->
-    <link th:href="@{/resources/bootstrap/5.3.8/css/bootstrap.min.css}" rel="stylesheet" type="text/css">
-    <script th:src="@{/resources/bootstrap/5.3.8/js/bootstrap.bundle.min.js}"></script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet" type="text/css">
+    <link th:href="@{/resources/bootstrap/5.3.9/css/bootstrap.min.css}" rel="stylesheet" type="text/css">
+    <script th:src="@{/resources/bootstrap/5.3.9/js/bootstrap.bundle.min.js}"></script>
+    <link th:href="@{/resources/bootstrap-icons/1.13.2/font/bootstrap-icons.min.css}" rel="stylesheet" type="text/css">
 
     <!-- jQuery validate js -->
-    <script th:src="@{/resources/jquery-validate/js/1.21.0/jquery.validate.min.js}"></script>
+    <script th:src="@{/resources/jquery-validate/js/1.22.1/jquery.validate.min.js}"></script>
 
     <!-- Fancytree js -->
     <script th:src="@{/resources/fancytree/2.38.5/jquery.fancytree-all.min.js}"></script>
 
     <!-- day js -->
-    <script integrity="sha384-DpVxUeeBWjUvUV1czyIHJAjh+jYUZFu2lLakbdua5vbwOrBGi1UgaKCHjTC+x3Ky" th:src="@{/resources/dayjs.1.11.20/dayjs.min.js}"></script>
+    <script integrity="sha384-1Ft4/JTNbt7S/44V0himpcjx+YfQ1a6W6SYBJMr94ba6jwZhWoWoLaZsMmtJILgq" th:src="@{/resources/dayjs.1.11.23/dayjs.min.js}"></script>
 
     <!-- Spring Security CSRF (ajax) -->
     <meta name="_csrf" th:content="${_csrf?.token ?: ''}" />
@@ -40,7 +40,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     <!-- Jackie CSS, JS and IMG -->
-    <link th:href="@{/resources/theme/edgel-5.3.6/edgel-red.min.css}" rel="stylesheet" type="text/css">
+    <link th:href="@{/resources/theme/edgel-5.3.8/css/edgel-red.min.css}" rel="stylesheet" type="text/css">
     <link th:href="@{/resources/theme/jackie/jackie.css}" rel="stylesheet" type="text/css">
     <link th:href="@{/resources/theme/jackie/jackie-quickfix.css}" rel="stylesheet" type="text/css">
     
@@ -49,7 +49,7 @@
 
     <!-- Error Handler JS -->
     <script th:src="@{/resources/theme/js/ErrorHandler.js}"></script>
-    <script th:inline="javascript" type="text/javascript">
+    <script type="text/javascript">
         const contextPath = /*[(|'@{/}'|)]*/ 'replaced-by-tl';
         const springContextPath = contextPath.replace(/\/+$/, ''); //remove trailing slash
         ErrorHandler.initialiseSpringContextPath(springContextPath);
