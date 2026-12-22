@@ -11,7 +11,6 @@ import org.testcontainers.utility.DockerImageName;
 @Slf4j
 public class UserKeyPairServiceOpenSSH10pt3IT extends BaseUserKeyPairServiceOpenSSHTest {
 
-
   @Override
   public DockerImageName getDockerImageForOpenSSH() {
     return DockerImageName.parse(DockerImage.OPEN_SSH_10pt3_IMAGE_NAME);

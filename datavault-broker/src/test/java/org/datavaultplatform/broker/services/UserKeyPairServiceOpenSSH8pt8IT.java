@@ -10,8 +10,7 @@ import org.testcontainers.utility.DockerImageName;
  */
 @Slf4j
 public class UserKeyPairServiceOpenSSH8pt8IT extends BaseUserKeyPairServiceOpenSSHTest {
-
-
+  
   @Override
   public DockerImageName getDockerImageForOpenSSH() {
     return DockerImageName.parse(DockerImage.OPEN_SSH_8pt8_IMAGE_NAME);

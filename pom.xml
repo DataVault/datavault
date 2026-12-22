@@ -37,12 +37,12 @@
     <skip.integration.tests>false</skip.integration.tests>
 
     <!-- https://mvnrepository.com/artifact/org.jacoco/jacoco-maven-plugin -->
-    <jacoco.plugin.version>0.8.15</jacoco.plugin.version>
+    <jacoco.plugin.version>0.8.16</jacoco.plugin.version>
 
     <!-- I've changed as I was able to test on my local deploy.  I could see the uploaded file in the
     Oracle gui -->
     <!-- https://mvnrepository.com/artifact/com.oracle.oci.sdk/oci-java-sdk-bom -->
-    <oci.java.sdk.bom.version>3.90.1</oci.java.sdk.bom.version>
+    <oci.java.sdk.bom.version>3.104.0</oci.java.sdk.bom.version>
 
     <!-- https://mvnrepository.com/artifact/net.i2p.crypto/eddsa -->
     <!-- <eddsa.version>0.3.0</eddsa.version> -->
@@ -50,13 +50,13 @@
     <!-- https://mvnrepository.com/artifact/org.apache.tika/tika-core -->
     <!-- DON'T CHANGE not sure why this was marked don't change all tests pass and nothing bad seen
     (so far) when I deploy locally -->
-    <tika.version>3.3.1</tika.version>
+    <tika.version>3.4.0</tika.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-surefire-plugin -->
-    <surefire.plugin.version>3.5.6</surefire.plugin.version>
+    <surefire.plugin.version>3.7.0</surefire.plugin.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-failsafe-plugin -->
-    <failsafe.plugin.version>3.5.6</failsafe.plugin.version>
+    <failsafe.plugin.version>3.7.0</failsafe.plugin.version>
 
     <!-- https://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-bom -->
     <aws.java.sdk.bom.version>1.12.797</aws.java.sdk.bom.version>
@@ -65,31 +65,31 @@
     <spring.retry.version>2.0.13</spring.retry.version>
 
     <!-- https://mvnrepository.com/artifact/org.owasp/dependency-check-maven -->
-    <owasp.dependency.check.version>12.2.2</owasp.dependency.check.version>
+    <owasp.dependency.check.version>13.1.0</owasp.dependency.check.version>
 
     <!-- https://mvnrepository.com/artifact/org.springframework.cloud/spring-cloud-starter-contract-stub-runner -->
     <spring.cloud.version>4.3.4</spring.cloud.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-collections4 -->
-    <commons.collections4.version>4.5.0</commons.collections4.version>
+    <commons.collections4.version>4.6.0</commons.collections4.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-compress -->
     <commons.compress.version>1.28.0</commons.compress.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.sshd/sshd-sftp -->
-    <sshd.sftp.version>2.18.0</sshd.sftp.version>
+    <sshd.sftp.version>2.20.1</sshd.sftp.version>
 
     <!-- https://mvnrepository.com/artifact/org.jsoup/jsoup -->
-    <jsoup.version>1.22.2</jsoup.version>
+    <jsoup.version>1.24.1</jsoup.version>
 
     <!-- https://mvnrepository.com/artifact/org.mockito/mockito-core -->
-    <mockito.version>5.23.0</mockito.version>
+    <mockito.version>5.25.0</mockito.version>
 
     <!-- https://mvnrepository.com/artifact/org.testng/testng -->
     <testng.version>7.12.0</testng.version>
 
     <!-- https://mvnrepository.com/artifact/org.bouncycastle/bcprov-jdk18on -->
-    <bouncy.castle.version>1.84</bouncy.castle.version>
+    <bouncy.castle.version>1.87</bouncy.castle.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-text -->
     <commons.text.version>1.15.0</commons.text.version>
@@ -98,45 +98,34 @@
     <commons.io.version>2.22.0</commons.io.version>
 
     <!-- https://mvnrepository.com/artifact/org.thymeleaf.extras/thymeleaf-extras-springsecurity6 -->
-    <thymeleaf.extras.version>3.1.5.RELEASE</thymeleaf.extras.version>
+    <thymeleaf.extras.version>3.1.7.RELEASE</thymeleaf.extras.version>
 
     <!-- https://mvnrepository.com/artifact/nz.net.ultraq.thymeleaf/thymeleaf-layout-dialect -->
     <thymeleaf.layout.version>4.0.1</thymeleaf.layout.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.directory.api/api-all -->
-    <apache.directory.api.version>2.1.8</apache.directory.api.version>
+    <apache.directory.api.version>2.1.9</apache.directory.api.version>
 
     <!-- https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
-    <springdoc.openapi.version>2.8.17</springdoc.openapi.version>
+    <springdoc.openapi.version>2.10.2</springdoc.openapi.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.velocity/velocity-engine-core -->
-    <velocity.version>2.4.1</velocity.version>
-    <!-- above here, updated 03April2025 -->
+    <velocity.version>2.5</velocity.version>
 
     <!-- https://mvnrepository.com/artifact/com.google.guava/guava -->
-    <guava.version>33.6.0-jre</guava.version>
+    <guava.version>33.8.0-jre</guava.version>
 
     <!-- https://mvnrepository.com/artifact/io.github.git-commit-id/git-commit-id-maven-plugin -->
-    <git.commit.id.maven.plugin.version>10.0.0</git.commit.id.maven.plugin.version>
-
-    <!-- above here, updated 18jul2024 -->
-
-    <!-- above here, updated 06may2024 -->
+    <git.commit.id.maven.plugin.version>10.1.0</git.commit.id.maven.plugin.version>
 
     <!-- https://mvnrepository.com/artifact/it.burning/cron-expression-descriptor -->
     <cron.expr.desc.version>1.2.10</cron.expr.desc.version>
 
-    <!-- above here, updated 19Apr2024 -->
-
     <!-- https://mvnrepository.com/artifact/org.apache.commons/commons-exec -->
     <commons.exec.version>1.6.0</commons.exec.version>
 
-    <!-- above here, updated 22Mar2024 -->
-
     <!-- https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path -->
     <json-path.version>3.0.0</json-path.version>
-
-    <!-- above here, updated 21Feb2024-->
 
     <!-- https://mvnrepository.com/artifact/com.bettercloud/vault-java-driver -->
     <vault.java.driver.version>5.1.0</vault.java.driver.version>
@@ -154,22 +143,22 @@
     <!-- <oro.version>2.0.8</oro.version> -->
 
     <!-- https://mvnrepository.com/artifact/com.tngtech.archunit/archunit-junit5 -->
-    <arch.unit.version>1.4.2</arch.unit.version>
+    <arch.unit.version>1.5.1</arch.unit.version>
 
     <!-- Source: https://mvnrepository.com/artifact/jakarta.xml.bind/jakarta.xml.bind-api -->
-    <jakarta-xml-bind-api.version>4.1.0-M1</jakarta-xml-bind-api.version>
+    <jakarta-xml-bind-api.version>4.1.0-M2</jakarta-xml-bind-api.version>
 
     <!-- Source: https://mvnrepository.com/artifact/io.micrometer/micrometer-tracing-bridge-brave -->
-    <micrometer.io.version>1.7.0</micrometer.io.version>
+    <micrometer.io.version>1.7.3</micrometer.io.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-site-plugin -->
-    <maven.site.plugin.version>3.21.0</maven.site.plugin.version>
+    <maven.site.plugin.version>3.22.0</maven.site.plugin.version>
 
     <!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-enforcer-plugin -->
-    <maven.enforcer.plugin.version>3.6.3</maven.enforcer.plugin.version>
+    <maven.enforcer.plugin.version>3.7.0</maven.enforcer.plugin.version>
 
     <!-- https://mvnrepository.com/artifact/com.bucket4j/bucket4j_jdk17-core -->
-    <bucket4j.version>8.19.0</bucket4j.version>
+    <bucket4j.version>8.23.0</bucket4j.version>
   </properties>
 
 
