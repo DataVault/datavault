@@ -144,11 +144,8 @@
     <!-- https://mvnrepository.com/artifact/net.sf.supercsv/super-csv -->
     <super.csv.version>2.4.0</super.csv.version>
 
-    <!-- https://mvnrepository.com/artifact/com.jcraft/jsch -->
-    <!-- TODO - we should switch to actively maintained, drop-in replacement
-         if our tests pass with this library but sftp fails to datastore - I suspect datastore needs updating         
-         https://mvnrepository.com/artifact/com.github.mwiede/jsch/0.2.18 -->
-    <jcraft.jsch.version>0.1.55</jcraft.jsch.version>
+    <!-- https://mvnrepository.com/artifact/com.github.mwiede/jsch -->
+    <jcraft.jsch.version>2.28.9</jcraft.jsch.version>
 
     <!-- https://mvnrepository.com/artifact/gov.loc/bagit -->
     <bagit.version>5.2.0</bagit.version>
@@ -302,7 +299,7 @@
         <version>${apache.directory.api.version}</version>
       </dependency>
       <dependency>
-        <groupId>com.jcraft</groupId>
+        <groupId>com.github.mwiede</groupId>
         <artifactId>jsch</artifactId>
         <version>${jcraft.jsch.version}</version>
       </dependency>
